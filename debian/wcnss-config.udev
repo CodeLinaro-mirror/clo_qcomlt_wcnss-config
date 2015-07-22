@@ -1,1 +1,1 @@
-SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{dev_id}=="0x0", ATTR{type}=="1", KERNEL=="wlan*", NAME="wlan0", TAG+="systemd", ENV{SYSTEMD_WANTS}+="wcnss-bt.service"
+SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{dev_id}=="0x0", ATTR{type}=="1", KERNEL=="wlan*", NAME="wlan0", TAG+="systemd", ENV{SYSTEMD_WANTS}+="wcnss-config.service"
