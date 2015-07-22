@@ -1,0 +1,19 @@
+Source: wcnss-config
+Section: utils
+Priority: optional
+Maintainer: Nicolas Dechesne <nicolas.dechesne@linaro.org>
+Build-Depends: cdbs, debhelper (>= 7)
+Standards-Version: 3.9.3
+Homepage: https://git.linaro.org/landing-teams/working/qualcomm/wcnss-config.git
+Vcs-Git: https://git.linaro.org/landing-teams/working/qualcomm/wcnss-config.git
+Vcs-Browser: https://git.linaro.org/landing-teams/working/qualcomm/wcnss-config.git
+
+Package: wcnss-config
+Architecture: all
+Depends: ${misc:Depends}
+Provides: ${diverted-files}
+Conflicts: ${diverted-files}
+Description: WLAN and BT configuration files for WCN 
+ WCN is the integrated core in many QCOM devices that provides WLAN and BT
+ functionalities.
+

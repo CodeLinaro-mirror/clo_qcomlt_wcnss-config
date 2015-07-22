@@ -1,0 +1,8 @@
+[Unit]
+Description=wcnss bluetooth
+
+[Service]
+ExecStart=/usr/sbin/hciattach /dev/smd3 qualcomm
+Type=forking
+GuessMainPID=false
+RemainAfterExit=yes
