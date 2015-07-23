@@ -1,0 +1,18 @@
+#!/bin/sh
+MAC_FILE="/lib/firmware/wlan/macaddr0"
+
+# don't touch if the file already exists
+if [ ! -f ${MAC_FILE} ]; then
+    echo "Setting MAC address in ${MAC_FILE}"
+    for i in $(cat /proc/cmdline); do
+        case "$i" in
+            androidboot.serialno=*)
+                echo "0200${i#androidboot.serialno=}" > ${MAC_FILE}
+                ;;
+        esac
+    done
+
+    sed -i -e 's/.\{2\}/&:/g;s/.$//' ${MAC_FILE}
+else
+    echo "File ${MAC_FILE} already exists, do not override"
+fi
