@@ -8,12 +8,21 @@ Homepage: https://git.linaro.org/landing-teams/working/qualcomm/wcnss-config.git
 Vcs-Git: https://git.linaro.org/landing-teams/working/qualcomm/wcnss-config.git
 Vcs-Browser: https://git.linaro.org/landing-teams/working/qualcomm/wcnss-config.git
 
-Package: wcnss-config
+Package: wcnss-bt
 Architecture: all
 Depends: ${misc:Depends}
 Provides: ${diverted-files}
 Conflicts: ${diverted-files}
-Description: WLAN and BT configuration files for WCN 
- WCN is the integrated core in many QCOM devices that provides WLAN and BT
+Description: BT configuration files for WCN
+ WCN is the integrated core in many QCOM devices that provides  BT
+ functionalities.
+
+Package: wcnss-wlan
+Architecture: all
+Depends: ${misc:Depends}
+Provides: ${diverted-files}
+Conflicts: ${diverted-files}
+Description: WLAN configuration files for WCN
+ WCN is the integrated core in many QCOM devices that provides WLAN
  functionalities.
 
