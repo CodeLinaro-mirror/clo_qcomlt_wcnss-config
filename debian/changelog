@@ -1,3 +1,9 @@
+wcnss-config (1.4) vivid; urgency=medium
+
+  * wncss-bt: fix typo in service name
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Fri, 24 Jul 2015 11:24:12 +0200
+
 wcnss-config (1.3) vivid; urgency=medium
 
    * Add wcnss-gen-macaddr
