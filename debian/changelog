@@ -1,3 +1,9 @@
+wcnss-config (1.6) jessie; urgency=medium
+
+  * wcnss-bt.service: hciattach is in /usr/bin, not sbin, on Debian
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Wed, 14 Oct 2015 14:28:00 +0200
+
 wcnss-config (1.5) vivid; urgency=medium
 
   * debian: update udev rule for wcnss with new SMD
