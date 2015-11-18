@@ -1,3 +1,9 @@
+wcnss-config (1.7) jessie; urgency=medium
+
+  * wcnss-wlan: workaround for race condition
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Wed, 18 Nov 2015 10:44:56 +0100
+
 wcnss-config (1.6) jessie; urgency=medium
 
   * wcnss-bt.service: hciattach is in /usr/bin, not sbin, on Debian
