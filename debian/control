@@ -2,7 +2,7 @@ Source: wcnss-config
 Section: utils
 Priority: optional
 Maintainer: Nicolas Dechesne <nicolas.dechesne@linaro.org>
-Build-Depends: cdbs, debhelper (>= 7)
+Build-Depends: cdbs, debhelper (>= 7), dh-systemd (>= 1.5)
 Standards-Version: 3.9.3
 Homepage: https://git.linaro.org/landing-teams/working/qualcomm/wcnss-config.git
 Vcs-Git: https://git.linaro.org/landing-teams/working/qualcomm/wcnss-config.git
