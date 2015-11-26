@@ -1,3 +1,11 @@
+wcnss-config (1.8) jessie; urgency=medium
+
+  * Revert "wcnss-wlan: workaround for race condition"
+  * Revert "debian: make sure that wcnss-wlan and wcnss-bt services are properly enabled"
+  * wcnss-wlan.service: change type to oneshot
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Thu, 26 Nov 2015 15:27:54 +0100
+
 wcnss-config (1.7) jessie; urgency=medium
 
   * wcnss-wlan: workaround for race condition
