@@ -1,7 +1,8 @@
 [Unit]
 Description=wifi mac address generator
+Before=sysinit.target
+DefaultDependencies=false
 
 [Service]
 ExecStart=/usr/sbin/wcnss-gen-macaddr
-Type=forking
-GuessMainPID=false
+Type=oneshot
