@@ -7,7 +7,11 @@ if [ ! -f ${MAC_FILE} ]; then
     for i in $(cat /proc/cmdline); do
         case "$i" in
             androidboot.serialno=*)
-                echo "0200${i#androidboot.serialno=}" > ${MAC_FILE}
+                mac=${i#androidboot.serialno=}
+                # make sure that mac is 4-byte long (the serialno is an unsigned 32-bit)
+                # pad with '0' if needed
+                while [ ${#mac} -lt 8 ]; do mac="0$mac"; done
+                echo "0200${mac}" > ${MAC_FILE}
                 ;;
         esac
     done
