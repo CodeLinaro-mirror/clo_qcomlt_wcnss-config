@@ -1,3 +1,9 @@
+wcnss-config (1.9) jessie; urgency=medium
+
+  * wcnss-gen-macaddr: make sure that MAC address is exactly 4 bytes
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Tue, 24 May 2016 12:58:15 +0200
+
 wcnss-config (1.8) jessie; urgency=medium
 
   * Revert "wcnss-wlan: workaround for race condition"
