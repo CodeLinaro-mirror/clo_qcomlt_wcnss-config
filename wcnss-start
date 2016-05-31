@@ -1,0 +1,23 @@
+#!/bin/sh
+
+# check if we have a WCNSS available on the platform
+found=0
+for f in $(ls /sys/kernel/debug/remoteproc/*/name 2> /dev/null); do
+    name=$(cat $f)
+    if [ "${name%.wcnss}" != "$name" ] ; then
+	f=$(dirname $f)
+	echo "Found WCN at $f"
+	found=1
+	break
+    fi
+done
+
+# no WCNSS, then move on..
+[ $found -eq 0 ] && exit
+
+# MAC addr
+wcnss-gen-macaddr
+
+modprobe wcn36xx
+modprobe wcn36xx-platform
+echo start > $f/state
