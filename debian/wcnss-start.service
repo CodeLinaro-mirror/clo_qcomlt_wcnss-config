@@ -1,0 +1,10 @@
+[Unit]
+Description=Start the WCN core
+After=systemd-remount-fs.service
+
+[Service]
+ExecStart=/usr/sbin/wcnss-start
+Type=oneshot
+
+[Install]
+WantedBy=multi-user.target
