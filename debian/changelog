@@ -1,3 +1,13 @@
+wcnss-config (1.10) jessie; urgency=medium
+
+  * debian: make sure that wcnss-wlan and wcnss-bt services are properly enabled
+  * wcnss-start: script to start remoteproc based WCNSS
+  * debian: new wcnss-start service
+  * debian: remove references to diverted-files
+  * debian: add wcnss-start package
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Wed, 01 Jun 2016 16:23:13 +0200
+
 wcnss-config (1.9) jessie; urgency=medium
 
   * wcnss-gen-macaddr: make sure that MAC address is exactly 4 bytes
