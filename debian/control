@@ -17,8 +17,15 @@ Description: BT configuration files for WCN
 
 Package: wcnss-wlan
 Architecture: all
-Depends: ${misc:Depends}
+Depends: ${misc:Depends} wcnss-start
 Description: WLAN configuration files for WCN
+ WCN is the integrated core in many QCOM devices that provides WLAN
+ functionalities.
+
+Package: wcnss-start
+Architecture: all
+Depends: ${misc:Depends}
+Description: Start WCN core on Qualcomm chipset
  WCN is the integrated core in many QCOM devices that provides WLAN
  functionalities.
 
