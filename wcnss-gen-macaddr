@@ -1,20 +1,25 @@
 #!/bin/sh
 MAC_FILE="/lib/firmware/wlan/macaddr0"
+MMC0_SERIAL="/sys/devices/platform/soc/*.sdhci/mmc_host/mmc0/mmc0:0001/serial"
 
 # don't touch if the file already exists
 if [ ! -f ${MAC_FILE} ]; then
+    # First try to probe the kernel cmd line
+    SERIAL=`sed -n 's/.*androidboot.serialno=\(\S*\).*/\1/p' /proc/cmdline`
+    if [ -z "${SERIAL}" ] && [ -f ${MMC0_SERIAL} ]; then
+        # If not in cmdline, try grabbing from the mmc0 serial entry
+        SERIAL=`sed -e 's/^0x//' $MMC0_SERIAL`
+    fi
+    if [ -z "${SERIAL}" ]; then
+        echo "Unable to find a valid serial number, not setting MAC address"
+        exit 1
+    fi
     echo "Setting MAC address in ${MAC_FILE}"
-    for i in $(cat /proc/cmdline); do
-        case "$i" in
-            androidboot.serialno=*)
-                mac=${i#androidboot.serialno=}
-                # make sure that mac is 4-byte long (the serialno is an unsigned 32-bit)
-                # pad with '0' if needed
-                while [ ${#mac} -lt 8 ]; do mac="0$mac"; done
-                echo "0200${mac}" > ${MAC_FILE}
-                ;;
-        esac
-    done
+    # make sure that mac is 4-byte long (the serialno is an unsigned 32-bit)
+    # pad with '0' if needed
+    SERIAL=${SERIAL:0:8}
+    while [ ${#SERIAL} -lt 8 ]; do SERIAL="0$SERIAL"; done
+    echo "0200${SERIAL}" > ${MAC_FILE}
 
     sed -i -e 's/.\{2\}/&:/g;s/.$//' ${MAC_FILE}
 else
