@@ -1,3 +1,13 @@
+wcnss-config (1.11) jessie; urgency=medium
+
+  [ Nicolas Dechesne ]
+  * add .gitreview file
+
+  [ Ricardo Salveti ]
+  * wcnss-gen-macaddr: probe sysfs as fallback
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Wed, 08 Jun 2016 15:54:49 +0200
+
 wcnss-config (1.10) jessie; urgency=medium
 
   * debian: make sure that wcnss-wlan and wcnss-bt services are properly enabled
