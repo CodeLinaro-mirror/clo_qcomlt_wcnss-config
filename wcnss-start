@@ -19,5 +19,4 @@ done
 wcnss-gen-macaddr
 
 modprobe wcn36xx
-modprobe wcn36xx-platform
 echo start > "$f"/state
