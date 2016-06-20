@@ -1,3 +1,9 @@
+wcnss-config (1.11.2) jessie; urgency=medium
+
+  * wcnss-start: remove loading of wcn36xx-platform module
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Mon, 20 Jun 2016 11:40:29 +0300
+
 wcnss-config (1.11.1) unstable; urgency=medium
 
   * Fix bashisms in the shell scripts.
