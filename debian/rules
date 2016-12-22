@@ -2,6 +2,3 @@
 
 %:
 	dh $@ --with=systemd
-
-override_dh_systemd_start:
-	dh_systemd_start -pwcnss-start wcnss-start.service
