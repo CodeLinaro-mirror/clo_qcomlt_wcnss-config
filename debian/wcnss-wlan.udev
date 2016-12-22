@@ -1,5 +1,0 @@
-# set unique mac address
-# for 4.0 kernel, with downstream SMD
-SUBSYSTEM=="platform", ACTION=="add", DRIVERS=="WCNSS_CTRL", TAG+="systemd", ENV{SYSTEMD_WANTS}+="wcnss-wlan.service"
-# for 4.2+ with upstream-headed SMD
-SUBSYSTEM=="qcom_smd", ACTION=="add", DRIVERS=="qcom_smd_wcnss_ctrl", TAG+="systemd", ENV{SYSTEMD_WANTS}+="wcnss-wlan.service"

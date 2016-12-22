@@ -3,7 +3,5 @@
 %:
 	dh $@ --with=systemd
 
-# wcnss-wlan should not be started, they are triggered by udev rules
 override_dh_systemd_start:
-	dh_systemd_start -pwcnss-wlan --no-start wcnss-wlan.service
 	dh_systemd_start -pwcnss-start wcnss-start.service

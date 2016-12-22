@@ -15,8 +15,5 @@ done
 # no WCNSS, then move on..
 [ $found -eq 0 ] && exit
 
-# MAC addr
-wcnss-gen-macaddr
-
 modprobe wcn36xx
 echo start > "$f"/state
