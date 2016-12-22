@@ -1,3 +1,11 @@
+wcnss-config (1.12) stretch; urgency=medium
+
+  * debian: remove wcnss-bt package
+  * debian: remove wcnss-wlan and mac generation utility
+  * debian: rules: remove systemd override for wcnss-start package
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Thu, 22 Dec 2016 13:26:38 +0100
+
 wcnss-config (1.11.2) jessie; urgency=medium
 
   * wcnss-start: remove loading of wcn36xx-platform module
