@@ -6,9 +6,11 @@ for f in $(ls /sys/kernel/debug/remoteproc/*/name 2> /dev/null); do
     name=$(cat "$f")
     if [ "${name%.wcnss}" != "$name" ] ; then
         f=$(dirname "$f")
-        echo "Found WCN at $f"
-        found=1
-        break
+        if [ -f "$f"/state ]; then
+            echo "Found WCN at $f"
+            found=1
+            break
+        fi
     fi
 done
 
