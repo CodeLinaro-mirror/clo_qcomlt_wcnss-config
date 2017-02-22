@@ -1,3 +1,9 @@
+wcnss-config (1.13) stretch; urgency=medium
+
+  * wncss-start: ensure that 'state' field exists
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Wed, 22 Feb 2017 14:14:18 +0100
+
 wcnss-config (1.12) stretch; urgency=medium
 
   * debian: remove wcnss-bt package
